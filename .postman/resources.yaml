@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 0c2b9c8e-94d2-44b2-8e31-f6d23f511df1
+
+localResources:
+  specs:
+    - ../openapi.yaml

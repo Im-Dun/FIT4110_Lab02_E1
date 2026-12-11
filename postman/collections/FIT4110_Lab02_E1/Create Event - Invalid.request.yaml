@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:8000/v1/events
+method: POST
+body:
+  type: json
+  content: "{\r\n  \"capacity\": 40\r\n}"
+order: 7000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8000/v1/events
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Phiên thực hành API E1\",\r
+
+    \  \"capacity\": 40\r
+
+    }"
+order: 3000

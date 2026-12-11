@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8000/v1/events/evt-999
+method: GET
+order: 6000
